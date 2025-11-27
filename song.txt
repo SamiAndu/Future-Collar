@@ -3,5 +3,5 @@
 Verses1
 Chorus1
 Verses2
-Chorus2
+Chorus1
 
