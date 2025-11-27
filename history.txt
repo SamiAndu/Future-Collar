@@ -1,0 +1,205 @@
+(base) samuelyeneneh@192 FavoriteSong % touch song.txt
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	song.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+(base) samuelyeneneh@192 FavoriteSong % git add song.txt
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Song lyrics"
+[main (root-commit) 55d71d1] Song lyrics
+ 1 file changed, 35 insertions(+)
+ create mode 100644 song.txt
+(base) samuelyeneneh@192 FavoriteSong % touch chorus1.txt verses1.txt chorus2.txt verses2.txt
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	chorus1.txt
+	chorus2.txt
+	verses1.txt
+	verses2.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Separate Chorus and Verses created"
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	chorus1.txt
+	chorus2.txt
+	verses1.txt
+	verses2.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+(base) samuelyeneneh@192 FavoriteSong % git add chorus1.txt chorus2.txt verses1.txt verses2.txt
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Separate Chorus and Verses created"
+[main b705cb9] Separate Chorus and Verses created
+ 4 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 chorus1.txt
+ create mode 100644 chorus2.txt
+ create mode 100644 verses1.txt
+ create mode 100644 verses2.txt
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   verses1.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(base) samuelyeneneh@192 FavoriteSong % git add verses1.txt
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Verses1 updated"
+[main 7b4b221] Verses1 updated
+ 1 file changed, 7 insertions(+)
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   chorus1.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(base) samuelyeneneh@192 FavoriteSong % git add chorus1.txt
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Chorus1 updated"
+[main 9c3bd87] Chorus1 updated
+ 1 file changed, 6 insertions(+)
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   verses2.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(base) samuelyeneneh@192 FavoriteSong % git add verses2.txt
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Verses2 Updated"
+[main 4d2c49e] Verses2 Updated
+ 1 file changed, 6 insertions(+)
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   chorus2.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(base) samuelyeneneh@192 FavoriteSong % git add chorus2.txt            
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Chorus2 updated"
+[main f0eaa80] Chorus2 updated
+ 1 file changed, 6 insertions(+)
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   song.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(base) samuelyeneneh@192 FavoriteSong % git add song.txt
+(base) samuelyeneneh@192 FavoriteSong % git commit "Song.txt file updated"
+error: pathspec 'Song.txt file updated' did not match any file(s) known to git
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Song.txt file updated"
+[main 74e9311] Song.txt file updated
+ 1 file changed, 4 insertions(+), 32 deletions(-)
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   chorus1.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(base) samuelyeneneh@192 FavoriteSong % git add chorus1.txt
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "1 line removed from chorus1"
+[main c1041f8] 1 line removed from chorus1
+ 1 file changed, 1 deletion(-)
+(base) samuelyeneneh@192 FavoriteSong % git log
+commit c1041f8e361900e658afde7f2a6dbc00d4b511a2 (HEAD -> main)
+Author: Chesu <samuelandualem12@gmail.com>
+Date:   Thu Nov 27 11:04:59 2025 +0300
+
+    1 line removed from chorus1
+
+commit 74e9311a87033bf4d0db562ab806ea3879e0f298
+Author: Chesu <samuelandualem12@gmail.com>
+Date:   Thu Nov 27 11:03:18 2025 +0300
+
+    Song.txt file updated
+
+commit f0eaa8048f29519f23f7d86d72fb188c7d186e2f
+Author: Chesu <samuelandualem12@gmail.com>
+Date:   Thu Nov 27 11:00:13 2025 +0300
+
+    Chorus2 updated
+
+commit 4d2c49ebcf7192698ad806c6861d7b7870bddd37
+Author: Chesu <samuelandualem12@gmail.com>
+Date:   Thu Nov 27 10:59:19 2025 +0300
+
+    Verses2 Updated
+(base) samuelyeneneh@192 FavoriteSong % git revert c1041f8e361900e658afde7f2a6dbc00d4b511a2
+[main f8fe5a5] Revert "1 line removed from chorus1"
+ 1 file changed, 1 insertion(+)
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	deleted:    chorus2.txt
+	modified:   song.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.DS_Store
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(base) samuelyeneneh@192 FavoriteSong % git add song.txt
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Dupliacte chorus removed and replaced"
+[main 282ac4f] Dupliacte chorus removed and replaced
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+(base) samuelyeneneh@192 FavoriteSong % git status
+On branch main
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	deleted:    chorus2.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.DS_Store
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(base) samuelyeneneh@192 FavoriteSong % git add chorus2.txt
+(base) samuelyeneneh@192 FavoriteSong % git commit -m "Dupliacte chorus deleted"
+[main ee28016] Dupliacte chorus deleted
+ 1 file changed, 6 deletions(-)
+ delete mode 100644 chorus2.txt
+(base) samuelyeneneh@192 FavoriteSong % touch history.txt
+(base) samuelyeneneh@192 FavoriteSong % git log
+commit ee280168a6d3f528815d1733be3369afcd1b6729 (HEAD -> main)
+Author: Chesu <samuelandualem12@gmail.com>
+Date:   Thu Nov 27 11:14:46 2025 +0300
+
+    Dupliacte chorus deleted
+
+commit 282ac4f13ae4c9faa51b45e6ebb5977bbbffb138
+Author: Chesu <samuelandualem12@gmail.com>
+Date:   Thu Nov 27 11:14:07 2025 +0300
+
+    Dupliacte chorus removed and replaced
+
+commit f8fe5a53f98ef57b27fe8828eeb733f4f87f4ff4
+Author: Chesu <samuelandualem12@gmail.com>
+Date:   Thu Nov 27 11:07:27 2025 +0300
+
+    Revert "1 line removed from chorus1"
+    
+    This reverts commit c1041f8e361900e658afde7f2a6dbc00d4b511a2.
+
+commit c1041f8e361900e658afde7f2a6dbc00d4b511a2
+Author: Chesu <samuelandualem12@gmail.com>
+Date:   Thu Nov 27 11:04:59 2025 +0300
